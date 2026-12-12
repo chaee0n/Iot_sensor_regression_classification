@@ -9,6 +9,7 @@
 7. '명령어' 아이콘 아래의 6번째에 있는 파일 아이콘을 선택한다.
 
 <img width="293" height="298" alt="스크린샷 2026-12-12 164100" src="https://github.com/user-attachments/assets/22a3a7df-c347-4da9-a78e-ab3c31084ef5" />
+
 8. 이후, 가장 처음에 있는 '세션 저장소에 업로드' 아이콘을 눌러 3번에서 확인한 데이터를 불러온다.
 
 <img width="270" height="292" alt="스크린샷 2026-12-12 163918" src="https://github.com/user-attachments/assets/4dd0094b-7f15-4283-bd26-7e112fc4fe69" />
