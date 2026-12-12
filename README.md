@@ -6,13 +6,16 @@
 4. GitHub 사이트에서 기계학습실습_기말 과제.ipynb를 다운 받는다.
 5. Google Colab을 열고 새 노트북을 누른 뒤, 4번에서 다운 받은 ipynb 파일을 업로드 한다.
 6. 파일를 불러왔다면, 노트북 화면의 왼쪽에 있는 '명령어' 아이콘을 확인한다.
-<img width="293" height="298" alt="스크린샷 2026-12-12 164100" src="https://github.com/user-attachments/assets/22a3a7df-c347-4da9-a78e-ab3c31084ef5" />
-
 7. '명령어' 아이콘 아래의 6번째에 있는 파일 아이콘을 선택한다.
+
+<img width="293" height="298" alt="스크린샷 2026-12-12 164100" src="https://github.com/user-attachments/assets/22a3a7df-c347-4da9-a78e-ab3c31084ef5" />
 8. 이후, 가장 처음에 있는 '세션 저장소에 업로드' 아이콘을 눌러 3번에서 확인한 데이터를 불러온다.
-<img width="369" height="124" alt="스크린샷 2026-12-12 164132" src="https://github.com/user-attachments/assets/f9186f63-7346-4edc-ae7d-1ac3d2e3c4ef" />
+
+<img width="270" height="292" alt="스크린샷 2026-12-12 163918" src="https://github.com/user-attachments/assets/4dd0094b-7f15-4283-bd26-7e112fc4fe69" />
 
 9. 데이터를 업로드 한 뒤, 런타임 경고가 뜬다면 '확인' 버튼을 누른다.
+
+<img width="369" height="124" alt="스크린샷 2026-12-12 164132" src="https://github.com/user-attachments/assets/f9186f63-7346-4edc-ae7d-1ac3d2e3c4ef" />
 10. 데이터를 성공적으로 불러왔다면 주어진 코드를 순서대로 진행한다.
 
 *데이터 설명
