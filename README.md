@@ -4,6 +4,7 @@
 
 <img width="993" height="398" alt="스크린샷 2026-12-12 165556" src="https://github.com/user-attachments/assets/bf6547ab-d791-4daa-b906-f6832497a2c5" />
 
+
 2. 다운 받은 archive.zip 파일의 압축을 푼다.
 3. 압축을 푼 archive 파일에 IoT_Electronic_Nose_Challenge.csv 파일이 있는지 확인한다. (또는 위의 과정을 생락하고 GitHub에 업로드 되어있는 IoT_Electronic_Nose_Challenge.csv 데이터 파일 사용 가능)
 4. GitHub 사이트에서 기계학습실습_기말 과제.ipynb를 다운 받는다.
