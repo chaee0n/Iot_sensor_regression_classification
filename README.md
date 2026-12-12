@@ -4,8 +4,10 @@
 2. 다운 받은 archive.zip 파일의 압축을 푼다.
 3. 압축을 푼 archive 파일에 IoT_Electronic_Nose_Challenge.csv 파일이 있는지 확인한다. (또는 위의 과정을 생락하고 GitHub에 업로드 되어있는 IoT_Electronic_Nose_Challenge.csv 데이터 파일 사용 가능)
 4. GitHub 사이트에서 기계학습실습_기말 과제.ipynb를 다운 받는다.
-5. Google Colab을 열고 4번에서 다운 받은 ipynb 파일을 업로드 한다.
+5. Google Colab을 열고 새 노트북을 누른 뒤, 4번에서 다운 받은 ipynb 파일을 업로드 한다.
 6. 파일를 불러왔다면, 노트북 화면의 왼쪽에 있는 '명령어' 아이콘을 확인한다.
+<img width="293" height="298" alt="스크린샷 2026-12-12 164100" src="https://github.com/user-attachments/assets/22a3a7df-c347-4da9-a78e-ab3c31084ef5" />
+
 7. '명령어' 아이콘 아래의 6번째에 있는 파일 아이콘을 선택한다.
 8. 이후, 가장 처음에 있는 '세션 저장소에 업로드' 아이콘을 눌러 3번에서 확인한 데이터를 불러온다.
 <img width="369" height="124" alt="스크린샷 2026-12-12 164132" src="https://github.com/user-attachments/assets/f9186f63-7346-4edc-ae7d-1ac3d2e3c4ef" />
